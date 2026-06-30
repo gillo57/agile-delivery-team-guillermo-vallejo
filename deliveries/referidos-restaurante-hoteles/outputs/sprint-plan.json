@@ -1,0 +1,6 @@
+{
+  "sprint_goal": "El restaurante opera el ciclo completo de referidos: el cajero registra hoteles en menos de 30 segundos, el sistema calcula la comision automaticamente y cada hotel tiene un codigo/QR imprimible para activar el canal desde el primer dia.",
+  "capacity": 20,
+  "committed": 19,
+  "stories": ["US-08", "US-01", "US-02", "US-04", "US-03", "US-06"]
+}
